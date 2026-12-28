@@ -1,18 +1,19 @@
 # no_store for Homebrew
 
-Install on macOS with Xcode Command Line Tools and authenticated Git read access to this private tap.
+Use your regular macOS login with Xcode Command Line Tools and Git access to this private tap.
 
 ```sh
 brew install adlerjohn/no-store/no_store
 ```
 
-Start cleanup now and at login with `brew services start no_store`. Use `no_store status` to check the service and `no_store exclusions` to see your excluded directories. If switching from a manual source installation, uninstall it before starting the Homebrew service.
-
-These commands remove the service and program while keeping your exclusions.
+The cask builds the Swift program locally and starts cleanup now and at login. Check it with `no_store status` or view your directory rules with `no_store exclusions`.
 
 ```sh
-brew services stop no_store
 brew uninstall no_store
 ```
 
-This tap includes a checksummed source archive so Homebrew can build without a second private GitHub download. The [source repository](https://github.com/adlerjohn/no_store) contains the documentation and release helper.
+Uninstall stops the service, unregisters the login item and removes the command. Your exclusion list stays in your home directory.
+
+If switching from the old 0.1.0 formula, stop it with `brew services stop no_store` and remove it with `brew uninstall --formula no_store` before installing the cask. For an old source installation use `make uninstall` from its checkout instead.
+
+The [source repository](https://github.com/adlerjohn/no_store) contains the documentation and release helper.
