@@ -1,6 +1,6 @@
 # no_store for Homebrew
 
-Use your regular macOS login with Xcode Command Line Tools and Git access to this private tap.
+Use your regular macOS account with Homebrew and the Xcode Command Line Tools installed. No GitHub sign-in is required.
 
 ```sh
 brew install adlerjohn/no-store/no_store
