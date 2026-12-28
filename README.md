@@ -1,19 +1,18 @@
-# no_store for Homebrew
+# Homebrew tap
 
-Use your regular macOS account with Homebrew and the Xcode Command Line Tools installed. No GitHub sign-in is required.
+Install utilities from this public tap by using their full names. Homebrew adds the tap on the first install.
 
-```sh
-brew install adlerjohn/no-store/no_store
-```
+| Utility | Purpose | Install |
+| --- | --- | --- |
+| [no-store](https://github.com/adlerjohn/no-store) | Clean up new Finder `.DS_Store` files on macOS | `brew install adlerjohn/tap/no-store` |
 
-The cask builds the Swift program locally and starts cleanup now and at login. Check it with `no_store status` or view your directory rules with `no_store exclusions`.
+## no-store
 
-```sh
-brew uninstall no_store
-```
+Run the install command from your macOS account with the Xcode Command Line Tools installed. The cask builds the Swift program locally and starts it immediately and at login.
 
-Uninstall stops the service, unregisters the login item and removes the command. Your exclusion list stays in your home directory.
+- Check the service with `no-store status`.
+- List excluded directories with `no-store exclusions`.
+- Upgrade with `brew update` followed by `brew upgrade no-store`.
+- Remove the service and command with `brew uninstall no-store`. Your exclusions stay on disk.
 
-If switching from the old 0.1.0 formula, stop it with `brew services stop no_store` and remove it with `brew uninstall --formula no_store` before installing the cask. For an old source installation use `make uninstall` from its checkout instead.
-
-The [source repository](https://github.com/adlerjohn/no_store) contains the documentation and release helper.
+If you installed the older `no_store` package, follow the [migration instructions](https://github.com/adlerjohn/no-store#migrating-from-no_store) before installing the renamed cask.
