@@ -15,4 +15,8 @@ Run the install command from your macOS account with the Xcode Command Line Tool
 - Upgrade with `brew update` followed by `brew upgrade no-store`.
 - Remove the service and command with `brew uninstall no-store`. Your exclusions stay on disk.
 
-If you installed the older `no_store` package, follow the [migration instructions](https://github.com/adlerjohn/no-store#migrating-from-no_store) before installing the renamed cask.
+If you no longer use any utilities from this tap, you can remove it too.
+
+```sh
+brew untap adlerjohn/tap
+```
